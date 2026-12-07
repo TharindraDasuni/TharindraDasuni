@@ -1,0 +1,28 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E75B6" />
+      <stop offset="50%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#8E75B2" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="160" cy="160" r="120" />
+    </clipPath>
+  </defs>
+
+  
+  <circle cx="160" cy="160" r="145" stroke="url(#neonGrad)" stroke-width="3" stroke-dasharray="25 15 10 15" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 160 160" to="360 160 160" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <circle cx="160" cy="160" r="132" stroke="#00F5D4" stroke-width="2" stroke-dasharray="60 30" opacity="0.7">
+    <animateTransform attributeName="transform" type="rotate" from="360 160 160" to="0 160 160" dur="8s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <circle cx="160" cy="160" r="122" fill="#0d1117" stroke="url(#neonGrad)" stroke-width="4" />
+
+  
+  
+</svg>
